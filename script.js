@@ -1,5 +1,5 @@
 var canvas = document.getElementsByTagName("canvas")[0]
-
+//fillrect() //make a grey section on the left -> toolbox
 var ctx = canvas.getContext("2d");
 var mouseX=100;
 var mouseY=100;
@@ -147,8 +147,8 @@ class HarfJarr extends NahwBlock{
     constructor(word = "فِي"){
         super(word);
         this.img = img2;
-        this.x = 50;
-        this.y = 50;
+        this.x = 0;
+        this.y = 100;
     }
     addText(){
         ctx.font="40px Arial";
